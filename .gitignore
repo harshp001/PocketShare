@@ -4,3 +4,4 @@ __pycache__/
 .access_token
 shared/*
 !shared/.gitkeep
+README_backup.md
