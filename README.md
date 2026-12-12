@@ -1,4 +1,11 @@
-🚀 PocketShare
+
+<p align="center">
+  <img src="assets/pocketshare-banner.png"
+       alt="PocketShare - Personal File Sharing Server"
+       width="100%">
+</p>
+
+# 🚀 PocketShare
 
 Your personal file-sharing server. Your phone is the host.
 
